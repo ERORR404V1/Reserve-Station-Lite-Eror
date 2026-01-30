@@ -91,3 +91,9 @@
       uiWindowPos: 0,1
       strippingWindowPos: 1,1
       displayName: Mask
+    - name: eyes #Reserve - added back
+      slotTexture: glasses
+      slotFlags: EYES
+      uiWindowPos: 1,2
+      strippingWindowPos: 0,0
+      displayName: Eyes

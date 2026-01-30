@@ -265,12 +265,35 @@
   equipment:
     back: ClothingBackpackSatchelAdmin
     id: AdminPDA
+    eyes: ClothingEyesHudMultiversal #Reserve edit
   storage:
     back:
     - GasAnalyzer
     - trayScanner
     - AccessConfiguratorUniversal
     - Multitool
+    # Reserve admin stachel begin
+    - GeigerCounter
+    - HandheldHealthAnalyzer
+    - JawsOfLife
+    - PowerDrill
+    - WelderExperimental
+    - AnomalyScanner
+    - ForensicScanner
+    - NodeScanner
+    - RubberStampCentcom
+    - RubberStampApproved
+    - RubberStampDenied
+    - RubberStampSyndicate
+    - PenCentcom
+    - OmnimedToolDebug
+    - PlantAnalyzerDebug
+    - WeaponMeleeKnockbackStick
+    - DoorRemoteAll
+    - SuperSynthesizerInstrument
+    - PinpointerUniversal
+    - WeaponShotgunEnforcerRubber
+    # Reserve admin stachel end
 
 #Gladiator with spear
 - type: startingGear

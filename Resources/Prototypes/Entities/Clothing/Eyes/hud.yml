@@ -296,6 +296,8 @@
     damageContainers:
     - Biological
     - Inorganic
+    - Silicon #Reserve edit
+    - SiliconRadiation #Reserve edit # Goobstation - Make IPCs take radiation
   - type: ShowSyndicateIcons
 
 - type: entity
